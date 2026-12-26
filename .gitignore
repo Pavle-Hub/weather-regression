@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Dodato za projekat ---
+# Operativni sistem i editori
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Sacuvani modeli i privremeni rezultati
+*.joblib
+*.pkl
